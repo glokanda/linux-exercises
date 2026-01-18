@@ -1,0 +1,29 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Sensitive data (never commit these!)
+*.pem
+*.key
+*.env
+secrets.sh
+credentials.sh
+
+# Output directories
+/output/
+/temp/
+/data/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
